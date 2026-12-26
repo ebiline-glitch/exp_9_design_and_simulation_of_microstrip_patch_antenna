@@ -126,16 +126,9 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ### Graphs
 
+<img width="1080" height="1576" alt="image" src="https://github.com/user-attachments/assets/783119aa-2eea-4c98-a680-cf277b015e13" />
 
-* S11 vs frequency
-*(Include your own graph)*
-
-* VSWR vs frequency
-*(Include your own graph)*
-
-* 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
-
+<img width="1080" height="1333" alt="image" src="https://github.com/user-attachments/assets/e1fe21b0-b593-4945-9a20-8ae0289fd6d2" />
 
 ---
 
@@ -161,4 +154,5 @@ Gain =
 ## Conclusion
 
 A rectangular microstrip patch antenna was designed and simulated at ______ GHz using Ansys HFSS.
+<img width="1600" height="811" alt="image" src="https://github.com/user-attachments/assets/d0ae6b4e-f7fe-48d1-be01-2100e9a7cd83" />
 
